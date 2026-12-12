@@ -1,5 +1,11 @@
 # Joveo Talent Market Scout Agent
 
+**🚀 Live Demo:** [Open Talent Market Scout](https://talent-market-scout-tf6tbyrfvmvyjwphbbxnm6.streamlit.app/)
+
+**📂 GitHub Repository:** [Talent Market Scout](https://github.com/shravya-9723/talent-market-scout)
+
+LangGraph + Gemini + Arbeitnow Jobs API — Interactive hiring market intelligence with human-in-the-loop clarification.
+
 A beginner-friendly, production-structured AI agent built with **LangGraph**, **LangChain**, **Google Gemini**, **Pydantic**, and the **Arbeitnow Public Jobs API**. Given a hiring request (role, location, seniority, work mode), the agent decides whether the request is clear or ambiguous, pauses for human clarification when needed, searches live job postings with bounded retries, analyses demand/compensation/skills, and produces validated **JSON** and **Markdown** market briefs.
 
 ---

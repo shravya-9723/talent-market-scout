@@ -1,0 +1,227 @@
+{
+  "role": "Backend Software Engineer",
+  "location": "Backend Software Engineer",
+  "seniority": "Any",
+  "work_mode": "Any",
+  "currency": "EUR",
+  "generated_at": "2026-12-12 17:41 UTC",
+  "summary": "An analysis of 31 total postings shows zero exact local matches, with demand consisting of 1 remote and 30 global or European fallback postings. Key hiring is led by companies such as Nebius and Mistral.ai, while Kubernetes and Git emerge as top required skills across the dataset.",
+  "insights": [
+    {
+      "finding": "Nebius and Mistral.ai are the most active hiring companies, each posting 5 roles.",
+      "confidence": "High",
+      "supporting_postings": 5
+    },
+    {
+      "finding": "Kubernetes is the most frequently requested technical skill, appearing in 14 job postings.",
+      "confidence": "High",
+      "supporting_postings": 14
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Backend Software Engineer",
+    "salary_band": "EUR 44,400 - 101,400",
+    "top_skills": [
+      "Kubernetes",
+      "Git",
+      "Python",
+      "TypeScript",
+      "React"
+    ]
+  },
+  "hiring_outlook": {
+    "status": "Insufficient local data",
+    "explanation": "There are zero exact local postings found, restricting analysis entirely to remote and global fallback data."
+  },
+  "demand_metrics": {
+    "total_postings": 31,
+    "filtered_out_irrelevant": 0,
+    "insufficient_data": false,
+    "location_breakdown": {
+      "exact_location": 0,
+      "remote": 1,
+      "global_fallback": 30
+    },
+    "recent_7d": 31,
+    "recent_30d": 31,
+    "valid_date_count": 31,
+    "missing_or_invalid_date_count": 0,
+    "top_companies": [
+      {
+        "company": "Nebius",
+        "count": 5
+      },
+      {
+        "company": "Mistral.ai",
+        "count": 5
+      },
+      {
+        "company": "intercom",
+        "count": 2
+      },
+      {
+        "company": "Dashlane",
+        "count": 2
+      },
+      {
+        "company": "Sonarsource",
+        "count": 2
+      },
+      {
+        "company": "wolt",
+        "count": 1
+      },
+      {
+        "company": "Andercore",
+        "count": 1
+      },
+      {
+        "company": "Legal Counsel - 12 month FTC at Rightmove Greenhouse",
+        "count": 1
+      },
+      {
+        "company": "Ketch",
+        "count": 1
+      },
+      {
+        "company": "gitlab",
+        "count": 1
+      }
+    ],
+    "unique_companies": 20
+  },
+  "compensation_metrics": {
+    "sufficient_data": true,
+    "currency": "EUR",
+    "period": "annual",
+    "disclosed_count": 3,
+    "currency_sample_count": 3,
+    "disclosure_rate_pct": 9.7,
+    "min_salary": 10800.0,
+    "max_salary": 124800.0,
+    "median_salary": 78000.0,
+    "p25_salary": 44400.0,
+    "p75_salary": 101400.0,
+    "iqr_identical_to_median": false,
+    "excluded_other_currencies": {},
+    "notes": "Normalized 3 salary disclosures in EUR to annual equivalents."
+  },
+  "skills_metrics": [
+    {
+      "skill": "Kubernetes",
+      "count": 14
+    },
+    {
+      "skill": "Git",
+      "count": 13
+    },
+    {
+      "skill": "Python",
+      "count": 11
+    },
+    {
+      "skill": "TypeScript",
+      "count": 10
+    },
+    {
+      "skill": "React",
+      "count": 9
+    },
+    {
+      "skill": "Machine Learning",
+      "count": 8
+    },
+    {
+      "skill": "AWS",
+      "count": 8
+    },
+    {
+      "skill": "CI/CD",
+      "count": 8
+    },
+    {
+      "skill": "Java",
+      "count": 8
+    },
+    {
+      "skill": "Go",
+      "count": 8
+    },
+    {
+      "skill": "Linux",
+      "count": 8
+    },
+    {
+      "skill": "Node.js",
+      "count": 6
+    },
+    {
+      "skill": "PostgreSQL",
+      "count": 6
+    },
+    {
+      "skill": "Docker",
+      "count": 6
+    },
+    {
+      "skill": "Rust",
+      "count": 6
+    },
+    {
+      "skill": "JavaScript",
+      "count": 5
+    },
+    {
+      "skill": "LLMs / GenAI",
+      "count": 5
+    },
+    {
+      "skill": "Spring Boot",
+      "count": 5
+    },
+    {
+      "skill": "Terraform",
+      "count": 5
+    },
+    {
+      "skill": "Google Cloud (GCP)",
+      "count": 5
+    },
+    {
+      "skill": "Apache Kafka",
+      "count": 4
+    },
+    {
+      "skill": "C++",
+      "count": 4
+    },
+    {
+      "skill": "Salesforce",
+      "count": 3
+    },
+    {
+      "skill": "C#",
+      "count": 2
+    },
+    {
+      "skill": "REST APIs",
+      "count": 2
+    }
+  ],
+  "run_notes": {
+    "questions_asked": [
+      "What specific type of engineer are you looking for (e.g., Software, Mechanical, Civil)?",
+      "Do you have a specific city in Texas in mind, or should the role be remote?"
+    ],
+    "answers_received": {
+      "What specific type of engineer are you looking for (e.g., Software, Mechanical, Civil)?": "Backend Software Engineer",
+      "Do you have a specific city in Texas in mind, or should the role be remote?": "Backend Software Engineer"
+    },
+    "postings_analysed": 31,
+    "search_attempts": 1,
+    "assumptions_and_limitations": [
+      "Job postings were sourced exclusively from the public Arbeitnow API, which primarily indexes European and remote tech roles.",
+      "No exact local postings were found for 'Backend Software Engineer' (exact_location=0, remote=1, global_fallback=30). Remote and global/European fallback postings are separated and not presented as local demand."
+    ]
+  }
+}
